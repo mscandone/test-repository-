@@ -136,7 +136,7 @@ Before a turbulent month, the VIXCLS average was 20.24 in comparison to an avera
 
 
 
-This chart focuses on the two main signals, VIXCLS and UMCSENT and puts them into tables side by side. 
+This chart focuses on the two main signals, VIXCLS and UMCSENT and puts them into bar charts side by side. 
 
 
 ```{python}
@@ -197,7 +197,7 @@ plt.show()
 ```
 
 
-When looking at the visual Model B is the only one that comes in above the baseline. The dashed line across the bar chart is set at 50% success rate. I set the y-axis to 40% to enhance readability. 
+When looking at the visual Model B is the only one that comes in above the baseline. The dashed line across the bar chart is set at 50% success rate. I started the y-axis at 40% to make the differences easier to see, though this makes the gaps look bigger than they are.
 
 
 To determine which indicators were influential, I pulled the weight of each from Model B
@@ -208,7 +208,7 @@ coefs.sort_values()
 ```
 
 
-When disecting the output, a positive weight points toward a turbulent month while a negative weight points toward a calm month. The overall takeaway is that volatility had the biggest positive weight which translates to it being the strongest indicator of turbulence. VIXCLS had a positive weight which points towards more fear equaling turbulence. Consumer sentiment had a negative weight meaning lower confidence points toward turbulence. This output is focused on direction and less on size due to comparing varying units of measure. 
+When disecting the output, a positive weight points toward a turbulent month while a negative weight points toward a calm month. Volatility had a positive weight, meaning a more volatile month points toward a turbulent month next. VIXCLS had a positive weight which points towards more fear equaling turbulence. Consumer sentiment had a negative weight meaning lower confidence points toward turbulence. This output is focused on direction and less on size due to comparing varying units of measure. 
 
 
 I wanted to see if the results hold up for each luxury house, so I broke the accuracy out by stock. 
@@ -241,7 +241,7 @@ When breaking down each stock, Model B outperformed the baseline for 3 out of 4 
 
 So, when Wall Street gets nervous, does luxury fashion feel it the next month? The long and the short of it is yes, but only to a point.
 
-In the month before things got turbulent, the VIX was running higher and consumer sentiment was dipping. Simply put,  Wall Street and Main Street were both showing signs of worry before the turbulence actually showed up. Model B, which used those signals along with volatility, was the only model that beat the baseline, 62.3% vs. 58.3%. That is a real advantage, but when looking at the bigger picture that is only a difference of predicting 9 more months correctly out of a total of approximately 228 months predicted.
+In the month before things got turbulent, the VIX was running higher and consumer sentiment was dipping. Simply put,  Wall Street and Main Street were both showing signs of worry before the turbulence actually showed up. Model B, which used those signals along with volatility, was the only model that beat the baseline, 62.3% vs. 58.3%. That is a real advantage, but when looking at the bigger picture that is only a difference of predicting 9 more months correctly out of a total of approximately 228 stock months predicted.
 
 The results held up when I looked at each luxury house individually, too, not just all four together. Model B beat the baseline for Richemont, Kering and Hermes, but not LVMH. My educated guess is that LVMH's portfolio is so diversified that it just doesn't react to market-wide signals the way the others, with less diversified portfolios, do.
 

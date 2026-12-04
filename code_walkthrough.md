@@ -1,4 +1,4 @@
-#The Devil Wears Volatility - Code Walkthrough
+# The Devil Wears Volatility - Code Walkthrough
 
 ## Step 1: Loading Packages 
 

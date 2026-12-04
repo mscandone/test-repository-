@@ -47,7 +47,7 @@ prices.to_csv("data/luxury_prices.csv")
 
     [                       0%                       ]
     [**********************50%                       ]  2 of 4 completed
-    [**********************75%***********            ]  3 of 4 completed
+    [**********************50%                       ]  2 of 4 completed
     [*********************100%***********************]  4 of 4 completed
 
 Used the data provided from the St.Louis FED and iterated through the
@@ -309,7 +309,7 @@ is a pattern that shows before turbulent months and the model tests
 whether the signals predict turbulence.
 
 This chart focuses on the two main signals, VIXCLS and UMCSENT and puts
-them into tables side by side.
+them into bar charts side by side.
 
 ``` python
 means= data.groupby("turbulent_next")[["VIXCLS", "UMCSENT"]].mean()
@@ -387,7 +387,8 @@ plt.show()
 
 When looking at the visual Model B is the only one that comes in above
 the baseline. The dashed line across the bar chart is set at 50% success
-rate. I set the y-axis to 40% to enhance readability.
+rate. I started the y-axis at 40% to make the differences easier to see,
+though this makes the gaps look bigger than they are.
 
 To determine which indicators were influential, I pulled the weight of
 each from Model B
@@ -405,13 +406,13 @@ coefs.sort_values()
     dtype: float64
 
 When disecting the output, a positive weight points toward a turbulent
-month while a negative weight points toward a calm month. The overall
-takeaway is that volatility had the biggest positive weight which
-translates to it being the strongest indicator of turbulence. VIXCLS had
-a positive weight which points towards more fear equaling turbulence.
-Consumer sentiment had a negative weight meaning lower confidence points
-toward turbulence. This output is focused on direction and less on size
-due to comparing varying units of measure.
+month while a negative weight points toward a calm month. Volatility had
+a positive weight, meaning a more volatile month points toward a
+turbulent month next. VIXCLS had a positive weight which points towards
+more fear equaling turbulence. Consumer sentiment had a negative weight
+meaning lower confidence points toward turbulence. This output is
+focused on direction and less on size due to comparing varying units of
+measure.
 
 I wanted to see if the results hold up for each luxury house, so I broke
 the accuracy out by stock.
@@ -464,7 +465,7 @@ up. Model B, which used those signals along with volatility, was the
 only model that beat the baseline, 62.3% vs. 58.3%. That is a real
 advantage, but when looking at the bigger picture that is only a
 difference of predicting 9 more months correctly out of a total of
-approximately 228 months predicted.
+approximately 228 stock months predicted.
 
 The results held up when I looked at each luxury house individually,
 too, not just all four together. Model B beat the baseline for
