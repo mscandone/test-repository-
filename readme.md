@@ -46,8 +46,8 @@ prices.to_csv("data/luxury_prices.csv")
 ```
 
     [                       0%                       ]
-    [**********************50%                       ]  2 of 4 completed
-    [**********************50%                       ]  2 of 4 completed
+    [                       0%                       ]
+    [**********************75%***********            ]  3 of 4 completed
     [*********************100%***********************]  4 of 4 completed
 
 Used the data provided from the St.Louis FED and iterated through the
@@ -369,7 +369,7 @@ The baseline model was correct 58.3% of the time. Model A was correct
 outperformed the baseline and Model A. What this shows me is that Wall
 Street and the additional indicators add value to the model outside of
 looking at solely volatility. Model B has an advantage of 4 points but
-when you break it down over 228 months it equates to 9 more months
+when you break it down over 228 stock months it equates to 9 more months
 predicted correctly.
 
 This chart puts three accuracy scores side by side.

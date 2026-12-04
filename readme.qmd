@@ -181,7 +181,7 @@ print("Model A (volatility only):", round(acc_a, 3))
 print("Model B (volatility + signals):", round(acc_b, 3))
 ```
 
-The baseline model was correct 58.3% of the time. Model A was correct 55.3% of the time. Model B was correct 62.3% of the time. Model B outperformed the baseline and Model A. What this shows me is that Wall Street and the additional indicators add value to the model outside of looking at solely volatility. Model B has an advantage of 4 points but when you break it down over 228 months it equates to 9 more months predicted correctly. 
+The baseline model was correct 58.3% of the time. Model A was correct 55.3% of the time. Model B was correct 62.3% of the time. Model B outperformed the baseline and Model A. What this shows me is that Wall Street and the additional indicators add value to the model outside of looking at solely volatility. Model B has an advantage of 4 points but when you break it down over 228 stock months it equates to 9 more months predicted correctly. 
 
 
 
